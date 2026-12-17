@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="id">
+<html lang="id" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -14,7 +14,7 @@
       <div class="container">
         <div class="flex items-center justify-between relative">
           <div class="px-4">
-            <a href="#home" class="font-bold text-lg text-red-600"
+            <a href="#home" class="font-bold text-lg text-pink-600 block py-6"
               >Nur Hidayati</a
             >
           </div>
@@ -92,7 +92,7 @@
     <!-- Header End -->
 
     <!-- Hero Section Start -->
-    <section id="home" class="pt-36 lg:pt-16 overflow-x-clip">
+    <section id="home" class="pt-24 sm:pt-28 lg:pt-20 overflow-x-clip scroll-mt-16">
       <div class="container">
         <div class="flex flex-wrap">
           <div class="w-full self-center px-4 lg:w-1/2">
@@ -158,7 +158,7 @@
     <!-- Hero Section End -->
 
     <!-- About Section Start -->
-    <section id="about" class="pt-36 pb-32">
+    <section id="about" class="pt-20 pb-20 lg:pt-32 lg:pb-28 scroll-mt-16">
       <div class="container">
         <div class="flex flex-wrap">
           <div class="w-full px-4 mb-10 lg:w-1/2">
@@ -212,16 +212,16 @@
               hubungi-karena mengurus hidup orang lain jauh lebih mudah daripada
               memperbaiki hidup sendiri.
             </p>
-            <div class="flex items-center">
+            <div class="flex items-center gap-3">
               <!-- Instagram -->
               <a
-                href=""
-                class="w-9 h-9 mr-3 rounded-full flex justify-center text -slate-400 items-center border border-cyan-300 hover:border-slate-400 hover:bg-cyan-400 hover:text-white"
+                href="#"
+                aria-label="Instagram"
+                class="w-9 h-9 rounded-full flex justify-center items-center border border-slate-300 text-pink-600 hover:border-pink-600 hover:bg-pink-600 hover:text-white transition duration-300"
               >
                 <svg
-                  fill="#FF0069"
+                  class="w-5 h-5 fill-current"
                   role="img"
-                  width="20"
                   viewBox="0 0 24 24"
                   xmlns="http://www.w3.org/2000/svg"
                 >
@@ -231,15 +231,16 @@
                   />
                 </svg>
               </a>
-              <!-- tiktok -->
+              <!-- TikTok -->
               <a
-                href=""
-                class="w-9 h-9 mr-3 rounded-full flex justify-center text -slate-400 items-center border border-cyan-300 hover:border-slate-400 hover:bg-cyan-400 hover:text-white"
+                href="#"
+                aria-label="TikTok"
+                class="w-9 h-9 rounded-full flex justify-center items-center border border-slate-300 text-pink-600 hover:border-pink-600 hover:bg-pink-600 hover:text-white transition duration-300"
               >
                 <svg
-                  fill="#FF0069"
+                  class="w-5 h-5 fill-current"
                   role="img"
-                  viewBox="0 0 26 26"
+                  viewBox="0 0 24 24"
                   xmlns="http://www.w3.org/2000/svg"
                 >
                   <title>TikTok</title>
@@ -248,15 +249,16 @@
                   />
                 </svg>
               </a>
-              <!-- tiktok -->
+              <!-- WhatsApp -->
               <a
-                href=""
-                class="w-9 h-9 mr-3 rounded-full flex justify-center text -slate-400 items-center border border-cyan-300 hover:border-slate-400 hover:bg-cyan-400 hover:text-white"
+                href="#"
+                aria-label="WhatsApp"
+                class="w-9 h-9 rounded-full flex justify-center items-center border border-slate-300 text-pink-600 hover:border-pink-600 hover:bg-pink-600 hover:text-white transition duration-300"
               >
                 <svg
-                  fill="#FF0069"
+                  class="w-5 h-5 fill-current"
                   role="img"
-                  viewBox="0 0 28 28"
+                  viewBox="0 0 24 24"
                   xmlns="http://www.w3.org/2000/svg"
                 >
                   <title>WhatsApp</title>
@@ -273,19 +275,19 @@
     <!-- About Sectoion End -->
 
     <!-- Portfolio Section Start -->
-    <section id="portfolio" class="pt-36 pb-16 bg-slate-100">
+    <section id="portfolio" class="pt-20 pb-16 lg:pt-28 bg-slate-100 scroll-mt-16">
       <div class="container">
         <div class="w-full px-4">
-          <div class="max-w-xl mx-auto text-center mb-16">
+          <div class="max-w-xl mx-auto text-center mb-10 lg:mb-16">
             <h4
-              class="font-semibold text-lg sm:text-4xl lg:text-5xl text-pink-600 mb-2"
+              class="font-semibold text-lg text-pink-600 mb-2"
             >
               Portfolio
             </h4>
-            <h2 class="font-bold text-slate-900 sm:text-4xl lg:text-5xl">
+            <h2 class="font-bold text-slate-900 text-3xl mb-4 sm:text-4xl lg:text-5xl">
               Rangkuman Studi Kasus Tanpa Validasi
             </h2>
-            <p class="font-medium text-md text-slate-800 md:text-lg">
+            <p class="font-medium text-base text-slate-600 md:text-lg">
               Berikut beberapa "proyek" analisis kehidupan orang lain yang
               disusun dari potongan cerita, asumsi liar, dan waktu luang lebih.
             </p>
@@ -418,52 +420,16 @@
               </div>
             </article>
           </div>
-
-          <div class="mb-12 p-4 md:w-1/2">
-            <div class="rounded-md shadow-md overflow-hidden">
-              <img
-                src="dist/img/nur2213.png"
-                alt="Nur"
-                width="600"
-                height="300"
-              />
-            </div>
-            <h3 class="font-semibold text-ls text-slate-950 mt-5 mb-3">
-              Landing Page Nur Hidayati
-            </h3>
-            <p class="font-medium text-base text-slate-800">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam,
-              inventore? Fuga, beatae.
-            </p>
-          </div>
-
-          <div class="mb-12 p-4 md:w-1/2">
-            <div class="rounded-md shadow-md overflow-hidden">
-              <img
-                src="dist/img/nur2213.png"
-                alt="Nur"
-                width="600"
-                height="300"
-              />
-            </div>
-            <h3 class="font-semibold text-ls text-slate-950 mt-5 mb-3">
-              Landing Page Nur Hidayati
-            </h3>
-            <p class="font-medium text-base text-slate-800">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam,
-              inventore? Fuga, beatae.
-            </p>
-          </div>
         </div>
       </div>
     </section>
     <!-- Portfolio Section End -->
 
     <!-- Clients Section Start -->
-    <section id="clients" class="pt-36 pb-32 bg-slate-700">
+    <section id="clients" class="pt-20 pb-20 lg:pt-32 lg:pb-28 bg-slate-700 scroll-mt-16">
       <div class="container">
         <div class="w-full px-4">
-          <div class="mx-auto text-center mb-16">
+          <div class="mx-auto text-center mb-10 lg:mb-16">
             <h4 class="font-semibold text-lg text-pink-600 mb-2">Clients</h4>
             <h2
               class="font-bold text-white text-3xl mb-4 sm:text-4xl lg:text-5xl"
